@@ -1,0 +1,6 @@
+# Direct dependencies for the interface, profiling, EDA and ML preprocessing.
+streamlit==1.61.0
+pandas>=2.2,<4
+numpy>=1.26,<3
+plotly>=6,<7
+scikit-learn>=1.6,<2

@@ -1,0 +1,21 @@
+# Based on the bundled minimal theme; adapted to ModelMind without remote fonts.
+[theme]
+base = "dark"
+primaryColor = "#C4F36B"
+backgroundColor = "#131517"
+secondaryBackgroundColor = "#222628"
+textColor = "#EDF0EC"
+font = "sans serif"
+borderColor = "#353B3C"
+baseRadius = "12px"
+buttonRadius = "8px"
+headingFontWeights = [500, 500, 500, 500, 500, 500]
+showSidebarBorder = true
+linkUnderline = false
+
+[theme.sidebar]
+backgroundColor = "#171A1C"
+secondaryBackgroundColor = "#2B3228"
+
+[browser]
+gatherUsageStats = false
